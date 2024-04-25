@@ -21,18 +21,18 @@ TheSeed, an e-commerce site clone, is a website for users to discover, create, a
 * Users should be able to remove products from their shopping cart.
 * Users should be able to preform a "transaction" to complete their purchase.
 
+## 4. Past Orders/Reorder
+* Users should be able to view their past orders.
+* Users should be able to reorder any of their past orders.
 
-## 4. Favorites
+## 5. Bonus: Favorites
 * Users should be able to view all of their favorite products.
 * Users should be able to favorite products.
 * Users should be able to delete products from their favorites.
 
 
-## 5. Bonus: Search
+## 6. Bonus: Search
 * Users should be able to search for products.
 * Users should be able to view the results of their search.
 
 
-## 6. Bonus: Past Orders/Reorder
-* Users should be able to view their past orders.
-* Users should be able to reorder any of their past orders.
